@@ -38,7 +38,7 @@ cecha komunikacji sieciowej, a nie dane zbierane przez HearNow.
 | Usługa | Cel | Co jest wysyłane |
 |---|---|---|
 | Serwery stacji radiowych (adresy dodane przez Ciebie lub wybrane z katalogu) | Odtwarzanie strumienia audio i odbiór metadanych ICY | Żądanie strumienia, adres IP |
-| Radio Browser (`api.radio-browser.info`) | Wyszukiwanie stacji w publicznym katalogu | Wpisana fraza wyszukiwania, adres IP |
+| Radio Browser (`api.radio-browser.info`) | Wyszukiwanie stacji w publicznym katalogu oraz zgłaszanie odsłuchów do publicznego licznika popularności stacji | Wpisana fraza wyszukiwania, identyfikator odtwarzanej stacji z katalogu, adres IP |
 | iTunes Search API (`itunes.apple.com`) | Pobranie okładki albumu dla aktualnie granego utworu | Tytuł utworu/wykonawca z metadanych ICY, adres IP |
 
 Zapytanie o okładkę wysyłane jest wyłącznie wtedy, gdy w ustawieniach włączone jest pobieranie
@@ -117,7 +117,7 @@ collected by HearNow.
 | Service | Purpose | What is sent |
 |---|---|---|
 | Radio station servers (URLs you add or pick from the directory) | Audio streaming and ICY metadata | Stream request, IP address |
-| Radio Browser (`api.radio-browser.info`) | Searching the public station directory | Your search term, IP address |
+| Radio Browser (`api.radio-browser.info`) | Searching the public station directory and reporting plays to its public station popularity counter | Your search term, the directory id of the station you play, IP address |
 | iTunes Search API (`itunes.apple.com`) | Fetching album artwork for the current track | Track/artist text from ICY metadata, IP address |
 
 Artwork lookups only happen when metadata fetching is enabled in settings; you can turn it
